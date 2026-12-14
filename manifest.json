@@ -1,0 +1,31 @@
+{
+  "manifest_version": "0.2",
+  "name": "video-qc-mcp",
+  "display_name": "Video QC & 9:16 Safe-Zone Proof MCP",
+  "version": "0.1.2",
+  "description": "Local FFmpeg MCP for video QC, -14 LUFS mastering, dead-air detection & 9:16 safe-zone proofs.",
+  "author": {
+    "name": "ShortsCutAI",
+    "url": "https://shortscutai.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rhinorescuejason-cpu/video-qc-mcp"
+  },
+  "license": "MIT",
+  "server": {
+    "type": "node",
+    "entry_point": "bin/video-qc-mcp.mjs",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/bin/video-qc-mcp.mjs", "--mcp"]
+    }
+  },
+  "tools": [
+    { "name": "inspect_video", "description": "Inspect video/audio streams via ffprobe" },
+    { "name": "check_loudness", "description": "Measure EBU R128 integrated loudness (LUFS) & true peak" },
+    { "name": "master_loudness", "description": "Two-pass linear -14 LUFS FFmpeg mastering (-n no-clobber)" },
+    { "name": "detect_dead_air", "description": "Detect silent pauses (>0.35s) and black frames" },
+    { "name": "render_safezone_proof", "description": "Render 9:16 Shorts/TikTok/Reels + 4:5 grid proof PNG" }
+  ]
+}

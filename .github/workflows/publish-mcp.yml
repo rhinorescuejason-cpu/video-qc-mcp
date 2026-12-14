@@ -10,30 +10,45 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     permissions:
-      contents: read
-      packages: write
+      contents: write
       id-token: write
     env:
       MCP_PUBLISHER_VERSION: v1.8.30
-      IMAGE_NAME: ghcr.io/rhinorescuejason-cpu/video-qc-mcp
+      REPO_SLUG: video-qc-mcp
 
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
 
-      - name: Log in to GitHub Container Registry
-        uses: docker/login-action@v3
-        with:
-          registry: ghcr.io
-          username: ${{ github.actor }}
-          password: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Build and push OCI image to GHCR
+      - name: Build MCPB bundle and upload GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          VERSION=$(node -p "require('./server.json').version")
-          docker build -t "${IMAGE_NAME}:${VERSION}" -t "${IMAGE_NAME}:latest" .
-          docker push "${IMAGE_NAME}:${VERSION}"
-          docker push "${IMAGE_NAME}:latest"
+          set -euo pipefail
+          VERSION=$(node -p "require('./package.json').version")
+          TAG="v${VERSION}"
+          BUNDLE="${REPO_SLUG}-${VERSION}.mcpb"
+          zip -r "$BUNDLE" manifest.json package.json bin src LICENSE README.md
+          SHA=$(sha256sum "$BUNDLE" | awk '{print $1}')
+          echo "Built $BUNDLE (sha256=$SHA)"
+
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$BUNDLE" --clobber
+          else
+            gh release create "$TAG" "$BUNDLE" \
+              --title "${TAG} — Official MCP Registry & MCPB Bundle" \
+              --notes "MIT zero-dependency local FFmpeg Video QC & 9:16 Safe-Zone Proof MCP server with verified MCPB bundle (sha256: ${SHA})."
+          fi
+
+          node -e "
+            const fs = require('node:fs');
+            const s = JSON.parse(fs.readFileSync('server.json', 'utf8'));
+            s.version = '${VERSION}';
+            s.packages[0].identifier = 'https://github.com/rhinorescuejason-cpu/${REPO_SLUG}/releases/download/${TAG}/${BUNDLE}';
+            s.packages[0].fileSha256 = '${SHA}';
+            fs.writeFileSync('server.json', JSON.stringify(s, null, 2) + '\n');
+          "
+          cat server.json
 
       - name: Install cosign
         uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6
