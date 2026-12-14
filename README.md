@@ -112,6 +112,14 @@ node ./bin/video-qc-mcp.mjs proof short_v1.mp4 --platform reels --grid-45 --out 
 
 ---
 
+## Glama MCP Server Listing
+
+[![rhinorescuejason-cpu/video-qc-mcp MCP server](https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-qc-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-qc-mcp)
+
+View the server listing on [Glama MCP Servers](https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-qc-mcp) to browse the 5 local QC tools, check its quality score, or inspect the schema online using [MCP Inspector](https://glama.ai/mcp/inspector).
+
+---
+
 ## Related Open-Source Tools & Free Browser Utilities
 
 - **Companion GPT-6.3 Astra 272K Token Budget Guard CLI:** [rhinorescuejason-cpu/astra-video-guard](https://github.com/rhinorescuejason-cpu/astra-video-guard)
