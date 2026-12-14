@@ -127,6 +127,11 @@ View the server listing on [Glama MCP Servers](https://glama.ai/mcp/servers/rhin
 - **Browser 1080×1920 Safe-Zone Checker + Transparent PNG Export (No CLI Needed):** https://shortscutai.com/calculators/shorts-safe-zone-checker
 - **Free AI Video & Voice Cost Calculators:** https://shortscutai.com/calculators/
 
+## Custom Pipelines & Support
+
+- Need **4K transparent safe-zone overlays, 20 pre-calibrated `.ass` caption presets, and Remotion/FFmpeg starter kits**? See the [ShortsCutAI Creator Pro Pack](https://shortscutai.com/pro-pack).
+- **Studios, Agencies & SaaS Teams:** Want a custom local FFmpeg / MCP / Codex batch video QC or automation pipeline? Email `hello@shortscutai.com`.
+
 ## License
 
 [MIT](LICENSE)
