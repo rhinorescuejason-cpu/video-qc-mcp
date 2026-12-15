@@ -6,6 +6,17 @@
   "bin": {
     "video-qc-mcp": "./bin/video-qc-mcp.mjs"
   },
+  "files": [
+    "bin/",
+    "src/",
+    "skills/",
+    "manifest.json",
+    "LICENSE",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "start": "node ./bin/video-qc-mcp.mjs",
     "test": "node --test test/*.test.mjs"
