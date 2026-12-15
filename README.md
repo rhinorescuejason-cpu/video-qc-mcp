@@ -1,6 +1,7 @@
 # video-qc-mcp
 
 [![CI](https://github.com/rhinorescuejason-cpu/video-qc-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/rhinorescuejason-cpu/video-qc-mcp/actions/workflows/ci.yml)
+[![Glama MCP Server](https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-qc-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-qc-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 [![MCP 2024-11-05](https://img.shields.io/badge/MCP-stdio%20JSON--RPC%202.0-purple.svg)](src/mcp-server.mjs)
