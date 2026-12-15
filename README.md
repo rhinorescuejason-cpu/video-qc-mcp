@@ -1,5 +1,7 @@
 # video-qc-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-rhinorescuejason-cpu-video-qc-mcp-41dc5999/badge.svg)](https://www.tensorblock.co/mcp/servers/github-rhinorescuejason-cpu-video-qc-mcp-41dc5999)
+
 [![CI](https://github.com/rhinorescuejason-cpu/video-qc-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/rhinorescuejason-cpu/video-qc-mcp/actions/workflows/ci.yml)
 [![Glama MCP Server](https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-qc-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-qc-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
