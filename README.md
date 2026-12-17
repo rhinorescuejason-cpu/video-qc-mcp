@@ -1,6 +1,7 @@
 # video-qc-mcp
 
 [![CI](https://github.com/rhinorescuejason-cpu/video-qc-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/rhinorescuejason-cpu/video-qc-mcp/actions/workflows/ci.yml)
+[![GitHub stars](https://img.shields.io/github/stars/rhinorescuejason-cpu/video-qc-mcp?style=social)](https://github.com/rhinorescuejason-cpu/video-qc-mcp/stargazers)
 [![Glama MCP Server](https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-qc-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-qc-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
@@ -132,6 +133,10 @@ View the server listing on [Glama MCP Servers](https://glama.ai/mcp/servers/rhin
 
 - Need **4K transparent safe-zone overlays, 20 pre-calibrated `.ass` caption presets, and Remotion/FFmpeg starter kits**? See the [ShortsCutAI Creator Pro Pack](https://shortscutai.com/pro-pack).
 - **Studios, Agencies & SaaS Teams:** Want a custom local FFmpeg / MCP / Codex batch video QC or automation pipeline? Email `hello@shortscutai.com`.
+
+## Support
+
+If `video-qc-mcp` saved you QC time, please consider giving it a ⭐ on [GitHub](https://github.com/rhinorescuejason-cpu/video-qc-mcp) — it helps others discover the project!
 
 ## License
 
